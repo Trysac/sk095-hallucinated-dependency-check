@@ -1,0 +1,5 @@
+# Inert sample, never executed: only well-known names.
+requests==2.31.0
+numpy>=1.26
+flask[async]>=2
+-r other.txt

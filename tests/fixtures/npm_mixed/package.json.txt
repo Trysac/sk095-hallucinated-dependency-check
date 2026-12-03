@@ -1,0 +1,11 @@
+{
+  "name": "fixture-app",
+  "dependencies": {
+    "lodash": "4.17.21",
+    "lodsh": "1.0.0",
+    "left-pad-utils-helper": "1.0.0",
+    "@fakescope/widget": "1.0.0",
+    "express": "4.18.2",
+    "my-fork": "github:example/my-fork"
+  }
+}
