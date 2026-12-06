@@ -1,6 +1,8 @@
 ---
 name: hallucinated-dependency-check
 description: "Check dependency manifests offline and flag package names that look hallucinated or suspicious before installing. Uses local heuristics and a bundled data file only; makes no network calls. Use when an agent added dependencies or a package name looks unfamiliar."
+metadata:
+  version: "1.0.0"
 ---
 
 # Hallucinated dependency check (Lite)
@@ -12,6 +14,14 @@ Offline review of dependency manifests before `install`. Use it on your own code
 - An agent added or changed dependencies.
 - A package name looks plausible but unfamiliar.
 - Right before running an install command.
+
+## When NOT to use
+
+- Calls to functions that do not exist in a real package: use api-hallucination-check.
+- Known vulnerabilities: use a vulnerability scanner; the check makes no network calls.
+- Confirming a package is legitimate: heuristics flag suspects; verify the registry page and maintainer yourself.
+- License and maintenance health of Go modules: use go-deps-review.
+- Maven, Gradle or NuGet health beyond names: use jvm-dotnet-deps-review.
 
 ## Agent flow
 
